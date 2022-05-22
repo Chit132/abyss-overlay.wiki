@@ -52,6 +52,18 @@ Go to `File Explorer`, Right-click `this pc` and click `properties`, to the righ
 
 ***
 
+## How to input API key manually
+
+If you are on Windows: Go to %appdata% and go to the Abyss Overlay folder.
+If you are on Mac: 
+Go to the config.json and add `"key":"INSERT_KEY_HERE"` in it putting a comma before and after if there is stuff in front of it. It will look something like:
+```json
+{"settings":{"pos":[-31,349],"size":[1948,315],"bwgmode":"","client":"lunar", "key":"fgd5gf5g6-hgfh5fg7d8-jfg6d0875-fgd7sa9467", "shrink":false,"notifs":false,"color":[30.268249320225898,30.268249320225898,30.268249320225898,1]},"gamemode":""}
+```
+You can make sure your config is written correctly by checking [a JSON validator](https://jsonlint.com/).
+
+***
+
 ## Labymod won't work with the overlay
 
 Change your client from `LabyMod` to `Vanilla` _(if you don't know how to change client look above)_
@@ -73,11 +85,11 @@ of chat in any way possible or else it will mess up with the overlay.
 
 ### Manually input API Key
 
-You can set your API key manually (see "How to input API key manually")
+You can set your API key manually (see ["How to input API key manually"](https://github.com/Chit132/abyss-overlay/wiki/Solutions-to-Issues#how-to-input-api-key-manually))
 
 ### Select the correct client
 
-If the icon in the top left of the overlay does not correlate with ur client change it (if you don't know how to see "How to change the overlays client")
+If the icon in the top left of the overlay does not correlate with ur client change it (if you don't know how to see ["How to change the overlays client"](https://github.com/Chit132/abyss-overlay/wiki/Solutions-to-Issues#how-to-change-the-overlays-client))
 
 ***
 

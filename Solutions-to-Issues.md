@@ -89,7 +89,7 @@ You can set your API key manually (see ["How to input API key manually"](https:/
 
 ### Select the correct client
 
-If the icon in the top left of the overlay does not correlate with ur client change it (if you don't know how to see ["How to change the overlays client"](https://github.com/Chit132/abyss-overlay/wiki/Solutions-to-Issues#how-to-change-the-overlays-client))
+If the icon in the top left of the overlay does not correlate with ur client change it (if you don't know how to, see ["How to change the overlays client"](https://github.com/Chit132/abyss-overlay/wiki/Solutions-to-Issues#how-to-change-the-overlays-client))
 
 ***
 
@@ -105,7 +105,7 @@ of chat in any way possible or else it will mess up with the overlay.
 
 ### Select the correct client
 
-If the icon in the top left of the overlay does not correlate with ur client change it (if you don't know how to see "How to change the overlays client")
+If the icon in the top left of the overlay does not correlate with ur client change it (if you don't know how to, see ["How to change the overlays client"](https://github.com/Chit132/abyss-overlay/wiki/Solutions-to-Issues#how-to-change-the-overlays-client))
 
 ### Known bugs
 As of current Skywars `/who` does not seem to be working _(even after the game has started)_

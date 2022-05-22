@@ -1,14 +1,14 @@
 # First-time user tutorial
 1. **Pick the correct install from [here](https://github.com/Chit132/abyss-overlay/releases/latest) and download it** [❓](#)
-2. **Upon entering you may be warned that the app or author is unrecognized (like seen below) this is because the app has no certificate (which costs money) just ignore this** [❓](#)
+2. **Upon entering you may be warned that the app or author is unrecognized (like seen below) this is because the app has no certificate (which costs money) just ignore this** [❓](https://github.com/Chit132/abyss-overlay/wiki/Solutions-to-Issues#picking-the-correct-install)
     <details>
     <summary>⚠ Warning Examples</summary>
     <img src="https://media.discordapp.net/attachments/822659322453950544/895578379712081960/Screenshot_2021-10-07_at_1.18.37_PM.png" alt="Mac Warning"> <img src="https://i.stack.imgur.com/3yXJM.png" alt="Windows Warning" height="250px">
     </details>
 3. **On install the overlay should open up, if this does not happen search for it in your OS's search bar**
-4. **Select the client which correlates with your Minecraft client** [❓](#)
-5. **Go onto `play.hypixel.net` and type in chat `/api new` the error that was on the abyss overlay should now be gone** [❓](#)
-6. **Join any game and type `/who`** (_keep in mind some gamemodes have `/who` blocked at the start of the game_) [❓](#)
+4. **Select the client which correlates with your Minecraft client** [❓](https://github.com/Chit132/abyss-overlay/wiki/Solutions-to-Issues#how-to-bypass-the-warning)
+5. **Go onto `play.hypixel.net` and type in chat `/api new` the error that was on the abyss overlay should now be gone** [❓](https://github.com/Chit132/abyss-overlay/wiki/Solutions-to-Issues#api-new-does-nothing)
+6. **Join any game and type `/who`** (_keep in mind some gamemodes have `/who` blocked at the start of the game_) [❓](https://github.com/Chit132/abyss-overlay/wiki/Solutions-to-Issues#who-does-nothing)
 
 ***
 

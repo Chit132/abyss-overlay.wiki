@@ -3,6 +3,7 @@
 If your PC is running on 64-bit install: Abyss.Overlay.Setup.v`[VERSION]`.exe
 If your PC is running on 32-bit install: Abyss.Overlay.Setup.v`[VERSION]`.x32.exe <br>
 **(If you do not understand this read the bottom message)**
+**(IGNORE THE BLOCMAPS)**
 
 ### MAC users
 If you are using any MAC device install Abyss_Overlay_v`[VERSION]`_MAC.zip

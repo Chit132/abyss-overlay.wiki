@@ -55,13 +55,7 @@ Go to `File Explorer`, Right-click `this pc` and click `properties`, to the righ
 
 ## How to input API key manually
 
-If you are on Windows: Go to %appdata% and go to the Abyss Overlay folder.
-If you are on Mac: 
-Go to the config.json and add `"key":"INSERT_KEY_HERE"` in it putting a comma before and after if there is stuff in front of it. It will look something like:
-```json
-{"settings":{"pos":[-31,349],"size":[1948,315],"bwgmode":"","client":"lunar", "key":"fgd5gf5g6-hgfh5fg7d8-jfg6d0875-fgd7sa9467", "shrink":false,"notifs":false,"color":[30.268249320225898,30.268249320225898,30.268249320225898,1]},"gamemode":""}
-```
-You can make sure your config is written correctly by checking [a JSON validator](https://jsonlint.com/).
+Go to the settings and go to the `Hypixel API Key` setting, paste your API key there
 
 ***
 

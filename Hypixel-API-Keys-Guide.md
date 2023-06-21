@@ -3,8 +3,12 @@ If you need detailed steps, read [the next section](#signing-into-the-dashboard)
 
 1. Log in to the [Hypixel Developer Dashboard](https://developer.hypixel.net/)
 2. Generate a development key
-3. Click the "Create App" button and fill out the input fields. Do not type anything generic, anything that violates Hypixel's policy, or anything that mentions that the key is for an external application - it will likely be rejected. It will probably be approved if you write about "a small project" that you are working on.
-4. Paste the key into the overlay settings. You may have to use your Development Key until your Personal Key gets approved.
+3. Click on the green copy button to the right
+4. Go to overlay and click on the box where it says "Click to paste API key"
+5. You're done!  
+**OPTIONAL STEPS:**
+6. Click the "Create App" button and the create a Public API Key. Fill out the input fields. Do not type anything generic, anything that violates Hypixel's policy, or anything that mentions that the key is for an external application - it will likely be rejected. It will probably be approved if you write about "a small project" that you are working on.
+7. Paste the key into the overlay settings. You may have to use your Development Key until your Personal Key gets approved.
 
 ## Signing into the dashboard
 

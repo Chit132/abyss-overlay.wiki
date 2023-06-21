@@ -1,5 +1,3 @@
-# Hypixel API Key Guide
-
 ## Quick Start
 If you need detailed steps, read [the next section](#signing-into-the-dashboard).
 

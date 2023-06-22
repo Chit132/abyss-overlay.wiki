@@ -9,7 +9,9 @@ The following steps will quickly get you started with using the Hypixel API with
 5. You're done!
 
 ## Disclaimer
-**IMPORTANT: Read the [API Policy](https://developer.hypixel.net/policies) before applying for a Personal API Key. Hypixel prohibits the use of the same key across multiple applications. If you do not comply with their policy, you could be banned from using the API entirely. The safest option is to generate a Development Keys as they expire.**
+**IMPORTANT:**  
+**Read the [API Policy](https://developer.hypixel.net/policies) before applying for a Personal API Key. Hypixel prohibits the use of the same key across multiple applications. If you do not comply with their policy, you could be banned from using the API entirely. The safest option is to generate Development Keys as they expire.**  
+_Either way, please use your Hypixel API with the overlay at your own risk! We do not have any instances of anyone getting banned for using the overlay yet, but we cannot guarantee anything._
 
 ## Signing into the dashboard
 
@@ -24,7 +26,7 @@ The [Hypixel Developer Dashboard](https://developer.hypixel.net/) is where you c
 5. Sign in to the dashboard with the Forums account you just created
 
 ## Creating an API Key
-
+The following could be tricky so try it at your own risk! We still recommend sticking to using only _Development Keys_.  
 Once you have access to the Developer Dashboard, click on the "Create API Key" button. This will generate a development key and will allow you to apply for a permanent key.
 
 | Development Key | Personal Key | Production Key |
@@ -33,13 +35,7 @@ Once you have access to the Developer Dashboard, click on the "Create API Key" b
 | Expires after 24 hours | Permanent | Permanent |
 | Generated instantly | Requires review | Requires URL and extensive review |
 
-Click on the "Create App" button located at the top-right corner (it will only work if you have an active development key). Select the "Personal" option unless you need the higher rate limit and have a website that you can use for verification. When filling out the details, avoid writing something too generic or something against Hypixel's policy. Do not say that it is being used for an overlay, or it will get rejected with a response along the lines of "Keys cannot be used for third-party applications. If you want to use one, contact the developer and tell them to migrate to our new dashboard". Here is an example application:
-
-`Personal Discord Stat Bot`
-```
-The API key will be used to run a small Discord bot in a private server that checks the statistics of Hypixel players.
-```
-***The "URL" input field is optional**
+Click on the "Create App" button located at the top-right corner (it will only work if you have an active development key). Select the "Personal" option unless you need the higher rate limit and have a website that you can use for verification. When filling out the details, avoid writing something too generic or something against Hypixel's policy.
 
 After creating the key, make sure to copy it and save it somewhere safe because you won't be able to view it again. If you lose it, you can select the application in the dashboard and click the "Regenerate API Key" button to obtain a new one. If the application gets rejected, try again with a different name and description. Take their feedback with the rejection into account.
 

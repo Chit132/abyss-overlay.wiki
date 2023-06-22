@@ -1,14 +1,15 @@
 ## Quick Start
-If you need detailed steps, read [the next section](#signing-into-the-dashboard).
+The following steps will quickly get you started with using the Hypixel API with Abyss Overlay. If you need detailed steps, read [the next section](#signing-into-the-dashboard).
 
-1. Log in to the [Hypixel Developer Dashboard](https://developer.hypixel.net/)
-2. Generate a development key
-3. Click on the green copy button to the right
+1. Log in to the [Hypixel Developer Dashboard](https://developer.hypixel.net/) (open in new tab)
+2. Generate a Development Key
+    - NOTE: development keys _expire every **3 days**_, but they are the [safest option](https://github.com/Chit132/abyss-overlay/wiki/Hypixel-API-Keys-Guide/_edit#disclaimer)
+3. Click on the green copy button to the right of the generated key
 4. Go to overlay and click on the box where it says "Click to paste API key"
-5. You're done!  
-**OPTIONAL STEPS:**
-6. Click the "Create App" button and the create a Public API Key. Fill out the input fields. Do not type anything generic, anything that violates Hypixel's policy, or anything that mentions that the key is for an external application - it will likely be rejected. It will probably be approved if you write about "a small project" that you are working on.
-7. Paste the key into the overlay settings. You may have to use your Development Key until your Personal Key gets approved.
+5. You're done!
+
+## Disclaimer
+**IMPORTANT: Read the [API Policy](https://developer.hypixel.net/policies) before applying for a Personal API Key. Hypixel prohibits the use of the same key across multiple applications. If you do not comply with their policy, you could be banned from using the API entirely. The safest option is to generate a Development Keys as they expire.**
 
 ## Signing into the dashboard
 
@@ -43,8 +44,10 @@ The API key will be used to run a small Discord bot in a private server that che
 After creating the key, make sure to copy it and save it somewhere safe because you won't be able to view it again. If you lose it, you can select the application in the dashboard and click the "Regenerate API Key" button to obtain a new one. If the application gets rejected, try again with a different name and description. Take their feedback with the rejection into account.
 
 ## Adding the key to the overlay
-
 To add the key to the overlay, simply open up the overlay settings and scroll down to the "Hypixel API Key" setting. Clear the old key if there is one, then click on the button to paste the new key. You may have to use your development key until your application gets approved.
+
+## Resetting/removing your API key from the overlay
+To reset/remove your API key from the overlay, head to settings and find the Hypixel API Key setting, and then click on the U-turn arrow button ⮌
 
 #
 Guide compiled with love by [@CreationNation1](https://github.com/CreationNation1) and [@Chit](https://github.com/Chit132)

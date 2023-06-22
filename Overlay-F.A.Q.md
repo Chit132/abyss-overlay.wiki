@@ -1,6 +1,6 @@
 # Overlay F.A.Q
 ## What information does the overlay store?
-We store **NONE** of your information on our end! Anything that the overlay stores, such as your API key, UUID, and all your settings, are stored locally on your PC. We cannot access any of your information, so rest assured that your information is safe!
+We store **NONE** of your information on our end! Anything that the overlay stores, such as your API key, UUID, and all your settings, are stored locally on your PC. No one, including us, can access any of your information, so rest assured that your information is safe!
 ## How are the players sorted?
 The players are sorted by their index
 ## What is index?

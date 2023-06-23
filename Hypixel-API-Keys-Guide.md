@@ -11,7 +11,7 @@ The following steps will quickly get you started with using the Hypixel API with
 ## Disclaimer
 **IMPORTANT:**  
 **Read the [API Policy](https://developer.hypixel.net/policies) before applying for a Personal API Key. Hypixel prohibits the use of the same key across multiple applications. If you do not comply with their policy, you could be banned from using the API entirely. The safest option is to generate Development Keys as they expire.**  
-_Either way, please use your Hypixel API with the overlay at your own risk! We do not have any instances of anyone getting banned for using the overlay yet, but we cannot guarantee anything._
+_Either way, please use your Hypixel API with the overlay at your own risk! We do not have any instances of anyone getting banned for using the overlay yet, but we cannot guarantee/encourage anything_.
 
 ## Signing into the dashboard
 
